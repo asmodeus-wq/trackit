@@ -1,0 +1,5 @@
+-keep class com.google.api.services.drive.** { *; }
+-keep class com.google.api.client.** { *; }
+-keep class net.sqlcipher.** { *; }
+-dontwarn org.apache.http.**
+-dontwarn com.google.api.client.**

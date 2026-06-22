@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Trackit</string>
+    <string name="drive_scope_appdata">https://www.googleapis.com/auth/drive.appdata</string>
+</resources>

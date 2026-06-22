@@ -1,0 +1,10 @@
+<data-extraction-rules>
+    <cloud-backup disableIfNoEncryptionCapabilities="true">
+        <exclude domain="database" path="trackit.db" />
+        <exclude domain="sharedpref" path="trackit_secure.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="database" path="trackit.db" />
+        <exclude domain="sharedpref" path="trackit_secure.xml" />
+    </device-transfer>
+</data-extraction-rules>

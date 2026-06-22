@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Trackit" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowSplashScreenBackground">@color/ic_launcher_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_trackit_foreground</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/trackit_seed</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

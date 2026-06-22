@@ -1,0 +1,4 @@
+<full-backup-content>
+    <exclude domain="database" path="trackit.db" />
+    <exclude domain="sharedpref" path="trackit_secure.xml" />
+</full-backup-content>
